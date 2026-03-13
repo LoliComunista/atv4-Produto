@@ -1,0 +1,19 @@
+package br.ulbra.Atividade4;
+
+public class Eletronico extends Produto {
+
+    private int garantiaMeses;
+
+    public Eletronico(String nome, double precoUnitario, int codigo, int garantiaMeses) {
+        super(nome, precoUnitario, codigo);
+        this.garantiaMeses = garantiaMeses;
+    }
+    public void nomeProd(){
+        System.out.println("Geladeira Eletrolux"+nome);
+    }
+    public void precoProd(){
+        System.out.println("preco");
+    }
+    
+
+}
